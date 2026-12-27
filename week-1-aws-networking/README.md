@@ -4,6 +4,8 @@ I was a cloud engineer intern at eCloudValley Philippines. In Week 1, I built fi
 
 I built everything by hand in the AWS website. Terraform (a tool that creates cloud resources from code) came later, in Week 3.
 
+The training provided the goals, guidance, and the sample Flask app. I built, configured, and tested each architecture.
+
 ## Projects
 
 | Project | What I built | Problem I solved |
