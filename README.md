@@ -59,8 +59,8 @@ The training program provided the project requirements and some starter code. Ea
 
 Thank you to the people who guided and worked with me:
 
-- [Raphael Justin Jambalos](https://www.linkedin.com/in/raphael-justin-jambalos/), Head of Technology at eCloudValley Philippines
-- [Isabella Jazmine T. Masangkay](https://www.linkedin.com/in/isabella-jazmine-t-masangkay-07015b2b/), President of Elevate Innovations Corp. and pioneer of the program
+- [Raphael Justin Jambalos](https://www.linkedin.com/in/raphael-justin-jambalos/), Head of Technology at eCloudValley Philippines during my internship
+- [Isabella Jazmine T. Masangkay](https://www.linkedin.com/in/isabella-jazmine-t-masangkay-07015b2b/), President of Elevate Innovations Corp. and one of the pioneers of the program
 - [Michelle Austria](https://www.linkedin.com/in/michelle-austria/), my Freshworks mentor
 - [Trixie Nicole Organiza](https://www.linkedin.com/in/trxncl/), Intern Facilitator
 - [Kryss Anne Decena](https://www.linkedin.com/in/kryss-anne-decena-bb997b256/), my capstone teammate
