@@ -6,6 +6,12 @@ I built everything by hand in the AWS website. Terraform (a tool that creates cl
 
 The training provided the goals, guidance, and the sample Flask app. I built, configured, and tested each architecture.
 
+## The finished system
+
+![Diagram of the finished Week 1 system. End users reach a load balancer through a custom domain over HTTPS. It sends traffic to an Auto Scaling group of one to five private app servers. The servers reach S3 and DynamoDB through private endpoints. An admin connects through a jumpbox, and images load straight from S3.](images/finished-system.png)
+
+*All five projects working together.*
+
 ## Projects
 
 | Project | What I built | Problem I solved |

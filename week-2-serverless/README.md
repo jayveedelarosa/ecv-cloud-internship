@@ -6,6 +6,12 @@ Serverless means AWS (Amazon's cloud platform) runs the servers, so I only manag
 
 The training provided starter code and guidance. I extended it, deployed it, tested it, and fixed the problems described here.
 
+## The main system
+
+![Diagram of an API client sending an HTTPS request to API Gateway, which passes it to Lambda functions. The functions use a products table and a stock history table, and send logs to CloudWatch.](images/architecture-1.png)
+
+*The product API, which the other two projects build on.*
+
 ## Projects
 
 | Project | What I built | Problem I solved |

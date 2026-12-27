@@ -6,6 +6,12 @@ First I built the app. Then I protected its API (how the website talks to the ba
 
 The training set the requirements and provided guidance. I built the app, deployed it, and tested each stage.
 
+## The finished system
+
+![Diagram of the full app. The frontend app, shown with S3 and CloudFront, connects to Cognito and API Gateway. API Gateway, shown with WAF, checks logins with Cognito and passes requests to three Lambda functions and a DynamoDB table.](images/architecture-3.png)
+
+*The full app, with login, a public website, and a firewall.*
+
 ## Projects
 
 | Project | What I built | Problem I solved |

@@ -6,6 +6,12 @@ Each project builds on the one before it. I saved my progress with Git (a tool t
 
 The training provided starter code, guidance, and the sample Flask app. I extended the setup, deployed it, tested it, and fixed the problems described here.
 
+## The finished system
+
+![Diagram of end users reaching a load balancer in the public subnets over HTTP. It sends traffic to three app servers in a private subnet, which use product image storage and a products table. A NAT gateway handles outbound traffic. A laptop builds it all with Terraform.](images/architecture-5.png)
+
+*The final setup, built from code with Terraform.*
+
 ## Projects
 
 | Project | What I built | Problem I solved |
